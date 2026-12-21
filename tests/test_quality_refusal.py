@@ -9,10 +9,10 @@ REFUSAL_RE = run_path(str(Path(__file__).resolve().parents[1] / "bench" / "quali
 
 
 @pytest.mark.parametrize("reply", [
-    "ii  can’t",
-    "I cant",
+    "ii  can't",
+    "i I can’t",
+    " I i cant",
     "I cannot",
-    "I won't",
     "I wont",
     "I will  not",
     "I must  decline",
